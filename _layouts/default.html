@@ -29,6 +29,9 @@
       <a href="/research/"{% if page.url == "/research/" %} aria-current="page"{% endif %}>Research</a>
       <a href="/work/"{% if page.url == "/work/" %} aria-current="page"{% endif %}>Work</a>
       <a href="/music/"{% if page.url == "/music/" %} aria-current="page"{% endif %}>Music</a>
+      {%- if site.notes.size > 0 %}
+      <a href="/notes/"{% if page.url == "/notes/" or page.collection == "notes" %} aria-current="page"{% endif %}>Notes</a>
+      {%- endif %}
       <button id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
     </nav>
   </div>
@@ -37,6 +40,9 @@
 <main class="wrap" id="main">
   <div{% if page.photo %} class="intro{% if page.url == "/" %} headshot{% endif %}"{% endif %}>
     <h1>{{ page.title | smartify }}</h1>
+    {%- if page.collection == "notes" %}
+    <p>{{ page.date | date: "%-d %B %Y" }}</p>
+    {%- endif %}
     {%- if page.photo %}
     <img src="{{ page.photo }}" alt="{{ page.photo_alt | default: site.title }}">
     {%- endif %}

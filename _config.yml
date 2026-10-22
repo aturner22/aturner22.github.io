@@ -6,6 +6,11 @@ lang: en-GB
 timezone: GB
 permalink: pretty
 
+collections:
+  notes:
+    output: true
+    permalink: /notes/:slug/
+
 plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
