@@ -6,6 +6,8 @@ I am a researcher and builder in statistics and machine learning with experience
 
 ## News
 
+- November 2026: [Poster](/assets/presentation-natural-sciences-showcase-2026.pdf) at [KIRS 2026](https://sites.google.com/keio.jp/kirs-2026/), [Keio University](https://www.keio.ac.jp/en/).
+- November 2026: [Poster](/assets/presentation-natural-sciences-showcase-2026.pdf) at the [Mathematics Alumni Reception](https://www.imperial.ac.uk/mathematics/), [Imperial College London](https://www.imperial.ac.uk/).
 - September 2026: [Poster](/assets/presentation-natural-sciences-showcase-2026.pdf) at the [Natural Sciences Showcase](https://www.imperial.ac.uk/natural-sciences/research/showcases-seminars/fons-showcase-2026-poster-competition/), [Imperial College London](https://www.imperial.ac.uk/).
 - August 2026: [Talk](/assets/presentation-cemracs-2026-aug.pdf) at [CEMRACS 2026](https://cemracs2026.math.cnrs.fr/en/research_session/projets/generative-ai-and-scenario-generation-in-insurance/), [CIRM](https://www.cirm-math.fr/) Marseille.
 - July 2026: [Poster and flash talk](/assets/presentation-advances-in-risk-modeling-2026.pdf) at [Advances in Risk Modeling](https://math.ethz.ch/fim/activities/conferences/past-conferences/2026/advances-in-risk-modeling/schedule.html), [ETH Zürich](https://ethz.ch/en.html).

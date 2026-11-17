@@ -15,6 +15,12 @@ MSc thesis, supervised by [Robin Ryder](https://sites.google.com/site/robryd/). 
 
 ## Presentations
 
+### [KIRS 2026, Keio University](https://sites.google.com/keio.jp/kirs-2026/) · Nov 2026
+Poster at the Keio-Imperial-Reading-Southampton joint workshop, 'Magnitude-Preserving Autoencoders' ([pdf](/assets/presentation-natural-sciences-showcase-2026.pdf)).
+
+### [Mathematics Alumni Reception, Imperial College London](https://www.imperial.ac.uk/mathematics/) · Nov 2026
+Poster, 'Magnitude-Preserving Autoencoders' ([pdf](/assets/presentation-natural-sciences-showcase-2026.pdf)).
+
 ### [Natural Sciences Showcase, Imperial College London](https://www.imperial.ac.uk/natural-sciences/research/showcases-seminars/fons-showcase-2026-poster-competition/) · Sep 2026
 Poster, 'Magnitude-Preserving Autoencoders' ([pdf](/assets/presentation-natural-sciences-showcase-2026.pdf)).
 
