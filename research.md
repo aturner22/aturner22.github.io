@@ -49,7 +49,7 @@ Poster prize, 'Scale-Preserving Autoencoders for High-Dimensional Heavy-Tailed D
 The 50th Research Students' Conference in Probability and Statistics, Imperial College London.
 
 ### [MSc project supervisor, Emily Simeons](https://www.imperial.ac.uk/study/courses/postgraduate-taught/environmental-data-science-machine-learning/) · 2026
-'CHAD: Causal Hierarchical Discovery for Weather-Aware World Models', MSc Environmental Data Science and Machine Learning, Imperial College London.
+'CHAD: Causal Hierarchical Discovery for Weather-Aware World Models', MSc Environmental Data Science and Machine Learning, Imperial College London. Prize for the best independent research project of the year.
 
 ### [Teaching assistant, Statistical Modelling and Supervised Learning](https://www.imperial.ac.uk/mathematics/) · 2026
 Undergraduate modules on the Mathematics course at Imperial College London.
