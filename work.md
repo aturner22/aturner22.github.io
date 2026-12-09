@@ -9,8 +9,6 @@ Please get in touch to discuss advisory positions, consulting roles or research 
 
 My work has spanned generative modelling of weather and climate, reinforcement learning for autonomous navigation, quantitative finance, unstructured-data extraction and general data science.
 
-### ![](/assets/logo-haziel.png) [Haziel](https://www.haziel.co.uk/)
-
 ### ![](/assets/logo-imperial.png) [Imperial College London](https://www.imperial.ac.uk/)
 
 ### ![](/assets/logo-galilei.png) [Galilei Investment Office](https://galilei.co.uk/)
