@@ -21,8 +21,8 @@ My work has spanned generative modelling of weather and climate, reinforcement l
 
 ## Independent projects
 
-### [Snowseer](https://aturner22.github.io/snowseer/) · 2026
-Submitted to [SoTA](https://ilikethefuture.com/)'s [Minimal-Shot Autonomy Commission](https://sotaletters.substack.com/p/sota-commission-i-minimal-shot-autonomy). Snowseer finds a road within a snow plough's camera feed when it is buried ([demo](https://aturner22.github.io/snowseer/), [code](https://github.com/aturner22/snowseer)).
+### [Snowseer](https://ashleyturner.info/snowseer/) · 2026
+Submitted to [SoTA](https://ilikethefuture.com/)'s [Minimal-Shot Autonomy Commission](https://sotaletters.substack.com/p/sota-commission-i-minimal-shot-autonomy). Snowseer finds a road within a snow plough's camera feed when it is buried ([demo](https://ashleyturner.info/snowseer/), [code](https://github.com/aturner22/snowseer)).
 
 ### [WIRE](https://wire-delta.vercel.app/) · 2025
 First place in the [OpenWeather Challenge](https://openweather.co.uk/blog/post/openweather-challenge-award-ceremony-at-imperial-college-london). WIRE turns weather forecasts into hazard scores for vulnerable populations ([app](https://wire-delta.vercel.app/), [code](https://github.com/aturner22/WIRE)).
