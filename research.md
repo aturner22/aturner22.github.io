@@ -7,8 +7,8 @@ Previous studies include an MSc in Statistics at [Imperial College London](https
 
 ## Papers
 
-### [Homogeneous Autoencoders: Magnitude-Preserving Representation Learning](https://gamex-network.github.io/assets/presentations/ashley-turner.pdf) · 2026
-Manuscript under review ([slides](https://gamex-network.github.io/assets/presentations/ashley-turner.pdf), [poster](/assets/presentation-exrec-2026.pdf)).
+### [Homogeneous Autoencoders: Magnitude-Preserving Representation Learning](https://arxiv.org/abs/2612.34479) · 2027
+[ICLR 2027](https://iclr.cc/Conferences/2027) ([paper](https://arxiv.org/pdf/2612.34479), [slides](https://gamex-network.github.io/assets/presentations/ashley-turner.pdf), [poster](/assets/presentation-exrec-2026.pdf), [code](https://github.com/aturner22/homogeneous-autoencoders)).
 
 ### [Approximate Bayesian Computation with Proper Scoring Rules: An Inference Framework for Calibrated Probabilistic Forecasts](/assets/paper-msc-thesis.pdf) · 2025
 MSc thesis, supervised by [Robin Ryder](https://sites.google.com/site/robryd/). Awarded the Winton Prize for the best MSc in Statistics project ([paper](/assets/paper-msc-thesis.pdf), [slides](/assets/paper-msc-thesis-slides.pdf), [poster](/assets/paper-msc-thesis-poster.pdf), [code](https://github.com/aturner22/unet_abc)).

@@ -6,6 +6,7 @@ I am a researcher and builder in statistics and machine learning with experience
 
 ## News
 
+- December 2026: [Homogeneous Autoencoders](https://arxiv.org/abs/2612.34479) accepted at [ICLR 2027](https://iclr.cc/Conferences/2027).
 - November 2026: Best project prize for [Emily Simeons](https://www.linkedin.com/in/emilysimeons)'s MSc thesis, which I supervised, on [Environmental Data Science and Machine Learning](https://www.imperial.ac.uk/study/courses/postgraduate-taught/environmental-data-science-machine-learning/) at Imperial College London.
 - November 2026: [Poster](/assets/presentation-natural-sciences-showcase-2026.pdf) at [KIRS 2026](https://sites.google.com/keio.jp/kirs-2026/), [Keio University](https://www.keio.ac.jp/en/).
 - November 2026: [Poster](/assets/presentation-natural-sciences-showcase-2026.pdf) at the [Mathematics Alumni Reception](https://www.imperial.ac.uk/mathematics/), [Imperial College London](https://www.imperial.ac.uk/).
